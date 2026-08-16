@@ -1,0 +1,39 @@
+Controlled First-Round Experimental Protocol (proposed; not yet executed)
+Site-Aware Imine Feasibility Prediction — V5 presentation specification
+
+PRIMARY QUESTION
+Does measurable imine conversion occur at 24 h under one standardised condition?
+
+PRE-RUN SOLUBILITY CHECK
+Test each reagent pair in dry acetonitrile before the comparison run. The check only determines whether the standard block is feasible; it does not change conditions reaction-by-reaction. Any insoluble pair is recorded as a protocol deviation and analysed outside the primary comparison.
+
+LOCKED STANDARD CONDITION
+Reaction scale: 0.100 mmol aldehyde
+Aldehyde: 1.00 equivalent
+Primary amine: 1.00 equivalent
+Solvent: dry acetonitrile
+Total volume: 1.00 mL
+Concentration: 0.100 M, referenced to aldehyde
+Temperature: 25.0 °C
+Vessel: sealed 2 mL borosilicate vial with PTFE-lined cap
+Stirring: 600 rpm magnetic stirring
+Atmosphere: nitrogen
+Water removal: activated 4 Å molecular sieves, 20 mg per vial, used for every reaction
+Sampling times: 10 min, 1 h, 2 h, and 24 h
+Primary analytical method: quantitative 1H NMR with the same preselected inert internal standard and acquisition method for every sample
+Aliquot/work-up: identical dry aliquot, dilution, internal-standard addition, and analysis sequence for every vial
+Primary success definition: measurable imine conversion above the validated analytical detection threshold at 24 h
+
+CONTROLS AND REPLICATION
+Positive reference: benzaldehyde + benzylamine under the identical standard condition
+Blanks: aldehyde-only and amine-only controls under the identical condition
+Replication: duplicate all ten reactions and controls where material allows; otherwise duplicate at least the reference and representative high/low-score reactions
+
+RECORDED OUTCOMES
+Conversion at every timepoint; 24 h binary endpoint; isolated yield if isolation is attempted; solubility; precipitation; side products; handling issues; and every protocol deviation.
+
+PREDEFINED FALLBACK
+If a pair fails the acetonitrile solubility pre-check, run it only in a separately labelled fallback block after the primary comparison. Do not mix fallback results into the primary high-score versus low-score analysis.
+
+SAFETY / GOVERNANCE
+This is a proposed controlled design, not an executed SOP. A competent chemist must approve quantities, solvent, internal standard, controls, SDS requirements, ventilation, waste handling, and local risk assessment before laboratory use.

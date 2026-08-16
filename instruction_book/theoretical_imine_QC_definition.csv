@@ -1,0 +1,17 @@
+row_type,criterion_or_level,operational_definition,source_field_or_rule,final10_pass_count,final10_fail_count,status
+criterion,Aldehyde -CHO site identified,Exactly one aldehyde site is available for the final pair,n_aldehyde_groups; n_possible_reaction_sites,10,0,PASS
+criterion,Eligible primary amine N identified,The retained amine passes the primary-amine structural flag,amine_flag_primary_amine,10,0,PASS
+criterion,Selected aldehyde site used,The reaction site is aldehyde and no site mismatch is recorded,reaction_site_type; reaction_site_mismatch,10,0,PASS
+criterion,No ketone/ester site incorrectly modified,Any existing ketone or ester is preserved,ketone_preserved; ester_preserved,10,0,PASS
+criterion,C=N motif present,The generated product contains the imine motif,imine_motif_present,10,0,PASS
+criterion,Aldehyde oxygen removed correctly,The aldehyde is consumed and no unexpected aldehyde remains,aldehyde_consumed; product_retains_unexpected_aldehyde,10,0,PASS
+criterion,RDKit sanitisation passed,Product generation completed with status 'ok',product_generation_status,10,0,PASS
+criterion,No unintended fragments,Canonical product SMILES contains one connected component,siteaware_imine_smiles,10,0,PASS
+criterion,Acceptable formal charge,Generated product formal charge is between -1 and +1,siteaware_imine_smiles (RDKit calculation),10,0,PASS
+criterion,Canonical SMILES generated,A non-empty product SMILES is present,siteaware_imine_smiles,10,0,PASS
+criterion,All 14 imine descriptors calculated,No imine descriptor is missing,imine_MolWt; imine_HeavyAtomCount; imine_ExactMolWt; imine_TPSA; imine_MolLogP; imine_MolMR; imine_NumHDonors; imine_NumHAcceptors; imine_NumRotatableBonds; imine_RingCount; imine_NumAromaticRings; imine_FractionCSP3; imine_NumHeteroatoms; imine_NumValenceElectrons,10,0,PASS
+criterion,Manual curation decision = keep,The final human-readable curation decision is keep,curation_decision,10,0,PASS
+reliability_level,High,One unambiguous aldehyde site and one amine site; sanitisation and descriptor calculation passed.,chemical_reliability_level,10,,OBSERVED
+reliability_level,Medium,Valid product with an extra-carbonyl or other review flag.,chemical_reliability_level,0,,NOT OBSERVED
+reliability_level,Low,Ambiguous site or unusual valence requiring manual review.,chemical_reliability_level,0,,NOT OBSERVED
+reliability_level,Reject,Invalid product or incorrect reaction site.,chemical_reliability_level,0,,NOT OBSERVED

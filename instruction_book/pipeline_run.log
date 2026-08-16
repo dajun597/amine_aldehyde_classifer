@@ -1,0 +1,27 @@
+[20:05:27] SMILES Parse Error: extra open parentheses while parsing: Clc1ccc(Cl)c(C=Nc2cccc(Br)c1
+[20:05:27] SMILES Parse Error: check for mistakes around position 13:
+[20:05:27] Clc1ccc(Cl)c(C=Nc2cccc(Br)c1
+[20:05:27] ~~~~~~~~~~~~^
+[20:05:27] SMILES Parse Error: Failed parsing SMILES 'Clc1ccc(Cl)c(C=Nc2cccc(Br)c1' for input: 'Clc1ccc(Cl)c(C=Nc2cccc(Br)c1'
+[20:05:27] SMILES Parse Error: unclosed ring for input: 'CC(C)c1cccc(C(C)C)c1N=Cc1cc(Cl)ccc2Cl'
+======================================================================
+Site-aware imine generation + model selection pipeline
+  data root : C:\Users\24363\Desktop\MH-ald_am_imine_explorer
+  outputs   : C:\Users\24363\Desktop\MH_siteaware_pipeline\outputs
+======================================================================
+[01] Building SMILES master + reaction mapping ...
+  -> smiles_master_table.csv (440 molecules)
+[02-05] Building site-aware training table + training model ...
+  -> ml_classification_interpretable_siteaware.csv (373 reactions)
+  descriptor columns: 42
+  training curation: keep=373, original!=siteaware imine=0
+[07] Generating site-aware candidate reactions + pattern ranking ...
+  amine descriptors: 6341 | aldehyde descriptors: 1919
+    candidate sweep: amine 1/750 (0 rows so far)
+    candidate sweep: amine 51/750 (37500 rows so far)
+    candidate sweep: amine 101/750 (75000 rows so far)
+    candidate sweep: amine 151/750 (112500 rows so far)
+    candidate sweep: amine 201/750 (150000 rows so far)
+    candidate sweep: amine 251/750 (187500 rows so far)
+    candidate sweep: amine 301/750 (225000 rows so far)
+    candidate sweep: amine 351/750 (262500 rows so far)

@@ -1,0 +1,36 @@
+Reaction Feasibility Validation Protocol
+
+Objective
+Validate whether the model-predicted high-feasibility and low-feasibility imine reactions match experimental outcomes under comparable conditions.
+
+Input
+Use the selected Top 30 predicted high-feasibility reactions and Top 30 predicted low-feasibility reactions.
+
+Experimental Setup
+1. Use the same or as similar as possible experimental conditions as the original dataset.
+2. Keep reaction conditions fixed across all validation reactions, including:
+   - reactant equivalents
+   - solvent
+   - concentration
+   - temperature
+   - reaction time
+   - work-up / analysis method
+3. Use the aldehyde and amine listed for each candidate reaction.
+4. Record whether the expected imine product is observed.
+
+Required Output
+For each reaction, record:
+- aldehyde SMILES or ID
+- amine SMILES or ID
+- predicted success probability
+- experimental yield or observed outcome
+- binary outcome: yield approximately 0 = failed; yield > 0 = non-zero outcome
+- brief notes on any experimental issue
+
+Validation Criterion
+The model is considered useful if:
+- predicted high-feasibility reactions mostly give non-zero yield, and
+- predicted low-feasibility reactions mostly give yield close to 0.
+
+Next Step
+If the Top 30 validation agrees reasonably well with the predictions, expand the experiment using the Top 300 predicted high-feasibility and Top 300 predicted low-feasibility reaction lists to enrich the dataset.
