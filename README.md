@@ -18,10 +18,10 @@ instead gives 0.907 and 0.822. The base rate — the success rate of the recorde
 reactions taken together — is 0.480, so following the ranking rather than choosing at
 random roughly doubles the proportion of reactions that work.
 
-The model is a logistic regression on 24 descriptors, kept in preference to a random
+The model is a logistic regression on 20 descriptors, kept in preference to a random
 forest and to gradient boosting because it performs as well and its coefficients can be
-read directly. Reading them shows the amine deciding more than the aldehyde: nine amine
-descriptors carry 46 per cent of the model's weight against 42 per cent for eleven
+read directly. Reading them shows the amine deciding more than the aldehyde: seven amine
+descriptors carry 46 per cent of the model's weight against 42 per cent for nine
 aldehyde descriptors. Aniline-type amines, heteroatom-rich amines and heavy amines all
 succeed well below the base rate, and halogenated aldehydes above it — the directions the
 reaction mechanism predicts, recovered from the data alone.
@@ -34,7 +34,7 @@ everything after depends on its output.
 | Notebook | What it does |
 | --- | --- |
 | `01_assemble_table.ipynb` | Assembles 34,493 files of structural, conformer and spectroscopic output into one table of 371 rows by 7,822 columns, counting every join so that any lost row can be accounted for |
-| `02_choose_features.ipynb` | Tests the fingerprint block against the descriptor block, discards fingerprints as harmful, and reduces 651 descriptors to 24 with an L1 penalty whose strength is chosen from held-out molecules |
+| `02_choose_features.ipynb` | Tests the fingerprint block against the descriptor block, discards fingerprints as harmful, and reduces 651 descriptors to 20 with an L1 penalty whose strength is chosen from held-out molecules, then removes columns that duplicate one another |
 | `03_theoretical_imine.ipynb` | Constructs the product of an aldehyde–amine pair that has never been made, so that an untested pair can be described as fully as a recorded one |
 | `04_choose_model.ipynb` | Compares four classifiers on the same descriptors and fits the final model |
 | `05_chapter4_analysis.ipynb` | Correlation structure among the selected descriptors, and the reaction patterns tested against the recorded reactions |
